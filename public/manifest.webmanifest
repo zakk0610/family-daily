@@ -1,0 +1,18 @@
+{
+  "name": "家的日常 · 居家食材、記帳、親子與日曆管家",
+  "short_name": "家的日常",
+  "description": "韓系奶油奶茶風家庭管家：食材效期地圖、全賣場收據拆帳、簡單記帳、小朋友 7 日點數與抄字、家庭與安親課表日曆。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF6F1",
+  "theme_color": "#FAF6F1",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

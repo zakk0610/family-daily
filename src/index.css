@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #FAF6F1;
+    color: #4A372B;
+    font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'PingFang TC', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.cream-card {
+  background: linear-gradient(180deg, #FFFDFB 0%, #FBF7F2 100%);
+  border: 1px solid #E8DDD1;
+  box-shadow: 0 4px 18px -6px rgba(110, 84, 64, 0.08);
+}
+
+.cream-pill-tray {
+  background-color: #F2EAE0;
+  border: 1px solid #E7DCD0;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
